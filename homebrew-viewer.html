@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homebrew Viewer | Dungeon Safe</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@400;600&family=Grenze+Gotisch:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">Dungeon Safe</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="statblock-manager.html">Statblock Manager</a>
+      <a href="homebrew-viewer.html" aria-current="page">Homebrew Viewer</a>
+    </nav>
+  </header>
+  <main>
+    <h2 class="heading">Homebrew Viewer</h2>
+    <div class="viewer">
+      <div class="shelf" id="shelf"></div>
+      <section class="reader">
+        <div class="reader-bar" id="bar" hidden>
+          <strong id="current"></strong>
+          <a id="newTab" target="_blank" rel="noopener">Yeni sekmede aç</a>
+        </div>
+        <p class="empty" id="empty">Okumak için raftan bir kitap seç.</p>
+        <iframe id="frame" hidden></iframe>
+      </section>
+    </div>
+  </main>
+  <script src="viewer.js"></script>
+</body>
+</html>
